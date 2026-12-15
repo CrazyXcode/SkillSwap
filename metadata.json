@@ -1,0 +1,6 @@
+{
+  "name": "SkillSwap",
+  "description": "Peer skill exchange and time-credit platform with marketplace, credit wallet ledger, atomic session booking, and mentor desk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
